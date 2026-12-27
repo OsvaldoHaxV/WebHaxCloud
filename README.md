@@ -10,7 +10,7 @@ Es una sola página de fichas con HTML, CSS y JavaScript. No usa dependencias ni
 
 | Archivo | Qué contiene |
 |---|---|
-| `index.html` | Todo el contenido: las fichas y los cuatro paneles de detalle |
+| `index.html` | Todo el contenido: las fichas y los cinco paneles de detalle |
 | `estilos.css` | El diseño. Los colores y las letras están al inicio, en `:root` |
 | `sitio.js` | Paneles, cambio de tema y botón para copiar el correo |
 | `tema.js` | Aplica el tema guardado antes de dibujar la página |

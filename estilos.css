@@ -68,6 +68,7 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.2; te
 .f-hola { justify-content: flex-end; gap: 0.9rem; }
 .f-hola h1 { max-width: 16ch; font-size: clamp(2.5rem, min(4vw, 7.4vh), 4.25rem); font-weight: 500; line-height: 1; letter-spacing: -0.02em; }
 .f-hola p { max-width: 38ch; margin: 0; font-size: 1.1875rem; line-height: 1.4; }
+.f-hola .ver { margin-top: 0; padding-top: 0.35rem; }
 
 /* Proyectos: la foto arriba, limpia; el texto abajo, sobre la ficha */
 
@@ -88,9 +89,9 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.2; te
 
 /* Listas dentro de las fichas */
 
-.f-cert dl { margin-top: 0.75rem; }
-.f-cert dl div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1rem; padding-block: 0.3rem; line-height: 1.35; }
-.f-cert dd { color: var(--suave); }
+.datos { margin-top: 0.75rem; }
+.datos div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1rem; padding-block: 0.3rem; line-height: 1.35; }
+.datos dd { color: var(--suave); }
 .puntos { margin-top: 1rem; color: var(--suave); }
 .puntos li { padding-block: 0.55rem; border-top: 1px solid var(--borde); line-height: 1.35; }
 
@@ -116,12 +117,10 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.2; te
 .logos li { display: flex; align-items: center; gap: 0.6rem; line-height: 1.5; }
 .logos svg { flex: none; width: 1.2rem; height: 1.2rem; }
 .i-proxmox { fill: #E57000; }
-.i-truenas { fill: #0A9BDC; }
-.i-ubiquiti { fill: #3F8CFF; }
-.i-cloudflare { fill: #F38020; }
-.i-linux { fill: var(--tinta); }
+.i-linux, .i-apple { fill: var(--tinta); }
+.i-windows11 { fill: #1A8FE3; }
+.i-powershell { fill: #5B8FE0; }
 .i-docker { fill: #2496ED; }
-.i-kubernetes { fill: #5486F0; }
 
 /* Tema */
 
@@ -173,7 +172,7 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.2; te
   .ficha, .f-enlaces { grid-column: span 3; }
   .f-hola { grid-column: span 4; }
   .f-ciber { grid-column: span 2; }
-  .f-sobre { grid-column: 1 / -1; }
+  .f-casos { grid-column: 1 / -1; }
   .p-equipos, .p-usuarios, .p-red { grid-column: span 2; }
   .foto { min-height: 19rem; }
   .foto img { flex: 1; height: 0; min-height: 0; aspect-ratio: auto; }
@@ -198,7 +197,7 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.2; te
   .f-enlaces { grid-area: 1 / 39 / 2 / 49; }
   .f-enlaces a { min-height: 0; }
   .f-ciber { grid-area: 3 / 1 / 5 / 10; }
-  .f-sobre { grid-area: 3 / 10 / 5 / 26; }
+  .f-casos { grid-area: 3 / 10 / 5 / 26; }
   .p-red { grid-area: 3 / 26 / 5 / 39; }
   .f-lab { grid-area: 2 / 39 / 5 / 49; }
   .f-cert { grid-area: 5 / 1 / 7 / 20; }
@@ -211,6 +210,8 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.2; te
 
 @media (min-width: 72rem) and (max-height: 52rem), (min-width: 72rem) and (max-width: 80rem) {
   html { font-size: 90%; }
+  .f-hola { gap: 0.6rem; }
+  .f-hola h1 { font-size: clamp(2.5rem, min(3.5vw, 5.9vh), 3.5rem); }
 }
 
 /* Paneles de detalle */
@@ -254,6 +255,9 @@ dialog[open] { animation: subir 0.22s ease-out; }
 .detalle .ficha > p { color: var(--suave); }
 .detalle .ficha > .usa { color: var(--tinta); }
 .detalle .usa { margin-top: auto !important; padding-top: 0.9rem; }
+.detalle .puntos { margin-bottom: 0.5rem; font-size: 1.0625rem; }
+.detalle .puntos li { padding-block: 0.65rem; line-height: 1.45; }
+.detalle .datos div { padding-block: 0.65rem; border-top: 1px solid var(--borde); font-size: 1.0625rem; line-height: 1.5; }
 .lista { margin-top: 0.9rem; font-size: 1.125rem; }
 .lista li { display: flex; justify-content: space-between; gap: 1.5rem; padding-block: 0.7rem; border-top: 1px solid var(--borde); line-height: 1.4; }
 .lista li:first-child { border-top: 0; }
