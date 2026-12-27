@@ -1,0 +1,3 @@
+/* Sin JavaScript, los paneles de detalle se leen debajo de las fichas. */
+dialog { position: static; display: block; height: auto; }
+.cerrar, .f-tema, .ver { display: none; }
