@@ -40,5 +40,5 @@ GitHub Pages publica la raíz de `main`: cada cambio que llega a esa rama sale e
 ## Créditos
 
 - Letras: [Funnel Display y Funnel Sans](https://github.com/Dicotype/Funnel), licencia OFL (copias en `recursos/fuentes/`).
-- Logos: [Simple Icons](https://simpleicons.org), CC0. Las marcas son de sus dueños.
+- Logos: [Simple Icons](https://simpleicons.org), CC0. Los de SentinelOne, Cato Networks y NAKIVO están redibujados a partir de sus íconos oficiales. Las marcas son de sus dueños.
 - Fotos de banco, CC0: [Top Down Tech](https://stocksnap.io/photo/top-workspace-ILQA1VXXOJ), [Oliver Klein](https://stocksnap.io/photo/chair-notebook-7ZPSYLVQNC) y [rawpixel](https://www.rawpixel.com/image/3286376).
