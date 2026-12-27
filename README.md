@@ -34,7 +34,7 @@ GitHub Pages publica la raíz de `main`: cada cambio que llega a esa rama sale e
 
 ## Al editar
 
-- La política de seguridad (CSP) solo permite archivos de este dominio. Los estilos y scripts van en sus archivos, no dentro del HTML, y un servicio externo hay que autorizarlo en `index.html` y `404.html`.
+- La política de seguridad (CSP) solo permite archivos de este dominio y la medición de visitas de Cloudflare. Los estilos y scripts van en sus archivos, no dentro del HTML, y un servicio externo hay que autorizarlo en `index.html` y `404.html`.
 - Al cambiar el nombre o el cargo, actualiza también los metadatos del `<head>` y `recursos/tarjeta.jpg`.
 
 ## Créditos
